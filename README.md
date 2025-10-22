@@ -1,66 +1,14 @@
-# 👋 Olá, eu sou o Yuri!
+<h1 align="center">Hi 👋, I'm Yuri</h1>
+<h3 align="center">A passionate frontend mobile developer from Brazil</h3>
 
-Sou **desenvolvedor Flutter** apaixonado por criar aplicativos bonitos, rápidos e bem estruturados.  
-Atualmente estou focado em **Mobile Development**, **arquiteturas limpas** e **boas práticas de código**.
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/yuri-trindade" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="yuri-trindade" height="30" width="40" /></a>
+</p>
 
----
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> </p>
 
-## 🚀 Tecnologias e Ferramentas
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=deviruy&show_icons=true&locale=en&layout=compact" alt="deviruy" /></p>
 
-💙 **Mobile:** Flutter, Dart, Kotlin, Swift  
-🧠 **Arquitetura:** Clean Architecture, MVVM, Provider, Riverpod  
-☁️ **Backend & APIs:** Firebase, Supabase, REST, Node.js  
-🛠️ **Dev Tools:** Git, VS Code, FVM, Android Studio, Postman  
-🎨 **UI/UX:** Material Design, Figma  
-
----
-
-## 🧩 Projetos em Destaque
-
-### 🏙️ [Goo App](https://github.com/seuusuario/goo_app)
-Aplicativo de viagens desenvolvido em Flutter.  
-- Lista cidades com detalhes e pedidos realizados.  
-- Uso de `Provider` para gerenciamento de estado.  
-- Animações suaves, design moderno e responsivo.  
-
-🧱 **Stack:** Flutter • Provider • Material Design  
-📱 **Status:** Em desenvolvimento  
-
----
-
-### 💬 [ChatMe](https://github.com/seuusuario/chatme)
-App de chat em tempo real com autenticação e mensagens persistentes.  
-- Firebase Authentication & Firestore  
-- UI inspirada no WhatsApp  
-- Suporte a temas claros e escuros  
-
-🚀 **Stack:** Flutter • Firebase • Provider  
-
----
-
-## 📈 Estatísticas
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=seuusuario&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=seuusuario&layout=compact&theme=tokyonight)
-
----
-
-## 🧠 O que estou aprendendo
-- Arquitetura limpa aplicada em Flutter  
-- Testes unitários e de widget  
-- Integração contínua (CI/CD) com GitHub Actions  
-
----
-
-## 💬 Conecte-se comigo!
-
-📧 **Email:** seuemail@gmail.com  
-💼 [LinkedIn](https://www.linkedin.com/in/seu-perfil)  
-🌐 [Portfólio](https://seu-portfolio.dev)  
-
-> “O código é como o humor — quando você precisa explicá-lo, ele não é bom.”  
-> — Cory House
-
----
-
-⭐ Se curtiu algum projeto, não esqueça de deixar uma estrela no repositório!
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=deviruy&show_icons=true&locale=en" alt="deviruy" /></p>
