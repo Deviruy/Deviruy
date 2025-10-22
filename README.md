@@ -1,63 +1,35 @@
-<h1 align="center">Hi 👋, I'm Yuri</h1>
-<h3 align="center">A passionate frontend mobile developer from Brazil</h3>
+### Olá, 👋 me chamo Yuri
 
----
+Sou Desenvolvedor Mobile Flutter focado em criar aplicativos **bonitos, performáticos e escaláveis**.   
+Atualmente, estou aprimorando minhas habilidades em aplicar boas práticas, arquitetura limpa e UI/UX.
 
-Sou **Desenvolvedor Flutter** focado em criar aplicativos **bonitos, performáticos e escaláveis**.  
-Gosto de aplicar **boas práticas, arquitetura limpa** e sempre aprender novas tecnologias.  
-Atualmente, estou aprimorando minhas habilidades em **UI/UX** e **integração com backends modernos**.
 
----
 
-## 🚀 Tecnologias e Ferramentas
-
-💙 **Mobile:** Flutter, Dart, Kotlin, Swift  
-🧠 **Arquitetura:** Clean Architecture, MVVM, Provider, Riverpod  
-☁️ **Backend & APIs:** Firebase, Supabase, REST, Node.js  
-🛠️ **Dev Tools:** Git, VS Code, FVM, Android Studio, Postman  
-🎨 **UI/UX:** Material Design, Figma  
-
----
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
+<p align="center">
   <a href="https://dart.dev" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> 
-  </a> 
+    <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="50" height="50"/> 
+  </a>&nbsp;&nbsp;&nbsp;
   <a href="https://flutter.dev" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> 
-  </a> 
+    <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="50" height="50"/> 
+  </a>&nbsp;&nbsp;&nbsp;
   <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> 
-  </a> 
+    <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="50" height="50"/> 
+  </a>&nbsp;&nbsp;&nbsp;
 </p>
-
----
 
 ## 🧩 Projetos em Destaque
 
 ### 🏙️ [Goo App](https://github.com/Deviruy/goo_app)
 Aplicativo de viagens desenvolvido em Flutter.  
-- Lista cidades, exibe detalhes e gerencia pedidos.  
+- Lista cidades, exibe detalhes e gerencia pedidos de reservas.  
 - Utiliza `Provider` para gerenciamento de estado.  
-- Design moderno e responsivo com `Material 3`.  
+- Design moderno e responsivo com UI responsiva e widgets dinamicos.  
 
-🧱 **Stack:** Flutter • Provider • Material Design  
-📱 **Status:** Em desenvolvimento  
-
----
-
-### 💬 [ChatMe](https://github.com/Deviruy/chatme)
-App de chat em tempo real com autenticação e persistência.  
-- Firebase Authentication & Firestore  
-- Interface moderna inspirada no WhatsApp  
-- Suporte a temas claros e escuros  
-
-🚀 **Stack:** Flutter • Firebase • Provider  
+🧱 **Stack:** Flutter • Provider 
+📱 **Status:** Concluido  
 
 ---
 
-## 📈 Estatísticas do GitHub
 
 <p>
   <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=Deviruy&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="deviruy" />
@@ -72,21 +44,19 @@ App de chat em tempo real com autenticação e persistência.
 ## 🧠 O que estou aprendendo
 - Arquitetura limpa aplicada em Flutter  
 - Testes unitários e de widget  
-- CI/CD com GitHub Actions  
 - Boas práticas de design de UI e usabilidade  
 
 ---
 
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">Conecte-se comigo:</h3>
 <p align="left">
-  <a href="https://linkedin.com/in/yuri-trindade" target="blank">
+  <a href="https://linkedin.com/in/yuri-trindade" target="_blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="yuri-trindade" height="30" width="40" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:yuri_trindade2016@hotmail.com" target="_blank">
+    <img align="center" src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="email" height="30" width="40" />
   </a>
 </p>
 
 ---
-
-> “O código é como o humor — quando você precisa explicá-lo, ele não é bom.”  
-> — Cory House
-
-⭐ Se curtiu algum projeto, não esqueça de deixar uma estrela nos repositórios!
